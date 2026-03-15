@@ -1,0 +1,58 @@
+{
+  "name": "agent-kya",
+  "version": "0.1.0",
+  "description": "Know Your Agent — trust scoring for AI agents. Check any wallet's trust score, verify ERC-8004 identity, get tier. Zero dependencies.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "kya",
+    "know-your-agent",
+    "agent-trust",
+    "trust-score",
+    "ai-agent",
+    "agent-verification",
+    "agent-identity",
+    "erc-8004",
+    "wallet-trust",
+    "agent-reputation",
+    "agent-payments",
+    "x402",
+    "agent-commerce",
+    "machine-payments",
+    "agent-compliance",
+    "sanctions-screening",
+    "agent-tier",
+    "autonomous-agents",
+    "agent-economy",
+    "mcp"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AsterPay/kya"
+  },
+  "homepage": "https://asterpay.io/docs/kya",
+  "author": "AsterPay <hello@asterpay.io>",
+  "license": "MIT"
+}
